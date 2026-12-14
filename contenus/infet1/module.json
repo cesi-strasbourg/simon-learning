@@ -1,0 +1,117 @@
+{
+  "code": "INFET1",
+  "titre": "Introduction aux réseaux",
+  "domaine": "Réseaux",
+  "niveau": "BAC+1",
+  "duree": "2 jours",
+  "description": "Comprendre comment des équipements communiquent : modèles OSI et TCP/IP, adressage IPv4, services réseau et diagnostic.",
+  "statut": "reference",
+  "couleur": "bleu",
+  "icone": "network",
+  "sequences": [
+    {
+      "groupe": "Jour 1",
+      "elements": [
+        {
+          "id": "ch-01",
+          "type": "chapitre",
+          "numero": 1,
+          "titre": "Découvrir ce qu'est un réseau informatique",
+          "duree_min": 60
+        },
+        {
+          "id": "ch-02",
+          "type": "chapitre",
+          "numero": 2,
+          "titre": "Comprendre les modèles OSI et TCP/IP",
+          "duree_min": 75,
+          "fichier": "02-modeles-osi-tcpip.md"
+        },
+        {
+          "id": "ch-03",
+          "type": "chapitre",
+          "numero": 3,
+          "titre": "Identifier les équipements réseau et distinguer LAN et WAN",
+          "duree_min": 75
+        },
+        {
+          "id": "ch-04",
+          "type": "chapitre",
+          "numero": 4,
+          "titre": "Comprendre et configurer l'adressage IPv4",
+          "duree_min": 90,
+          "fichier": "04-adressage-ipv4.md"
+        },
+        {
+          "id": "tp-4-1",
+          "type": "tp",
+          "titre": "TP 4.1 — Observer la configuration IPv4",
+          "duree_min": 30,
+          "fichier": "tp-4-1-configuration-ipv4.md",
+          "parent": "ch-04"
+        },
+        {
+          "id": "ch-05",
+          "type": "chapitre",
+          "numero": 5,
+          "titre": "Faire communiquer et diagnostiquer des équipements",
+          "duree_min": 90
+        },
+        {
+          "id": "ch-06",
+          "type": "chapitre",
+          "numero": 6,
+          "titre": "Travaux en autonomie : CCNA1 et préparation du serveur Apache",
+          "duree_min": 90
+        }
+      ]
+    },
+    {
+      "groupe": "Jour 2",
+      "elements": [
+        {
+          "id": "ch-07",
+          "type": "chapitre",
+          "numero": 7,
+          "titre": "TCP, UDP, ports et sockets",
+          "duree_min": 75
+        },
+        {
+          "id": "ch-08",
+          "type": "chapitre",
+          "numero": 8,
+          "titre": "HTTP, DNS, FTP et SMTP : les services du réseau",
+          "duree_min": 75
+        },
+        {
+          "id": "ch-09",
+          "type": "chapitre",
+          "numero": 9,
+          "titre": "Résolution de noms et fichier hosts",
+          "duree_min": 60
+        },
+        {
+          "id": "ch-10",
+          "type": "chapitre",
+          "numero": 10,
+          "titre": "NAT et accessibilité des services",
+          "duree_min": 60
+        },
+        {
+          "id": "ch-11",
+          "type": "chapitre",
+          "numero": 11,
+          "titre": "TP intégrateur : serveur Web Apache",
+          "duree_min": 120
+        },
+        {
+          "id": "ch-12",
+          "type": "chapitre",
+          "numero": 12,
+          "titre": "Restitutions, évaluation formative et bilan",
+          "duree_min": 60
+        }
+      ]
+    }
+  ]
+}
