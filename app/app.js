@@ -409,8 +409,11 @@ document.addEventListener('click',e=>{
   const l=e.target.closest('[data-item-link]');if(l){e.preventDefault();openItem(state.course.id,l.dataset.itemLink);}
 });
 window.addEventListener('hashchange',route);
-if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)root.dataset.theme='dark';
-$('theme').onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';};
+const THEME_KEY='learning-academy:theme';
+let savedTheme=null;try{savedTheme=localStorage.getItem(THEME_KEY);}catch(e){}
+if(savedTheme==='dark'||savedTheme==='light')root.dataset.theme=savedTheme;
+else if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)root.dataset.theme='dark';
+$('theme').onclick=()=>{const t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem(THEME_KEY,t);}catch(e){}};
 
 function loadErrorCard(){
   if(!LOAD_ERR)return '';
