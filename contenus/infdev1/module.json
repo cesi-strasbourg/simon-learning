@@ -1,0 +1,34 @@
+{
+  "code": "INFDEV1",
+  "titre": "Initiation à Git",
+  "domaine": "Réseaux",
+  "niveau": "BAC+1",
+  "duree": "1 jour",
+  "description": "",
+  "statut": "reference",
+  "couleur": "violet",
+  "icone": "file",
+  "sequences": [
+    {
+      "groupe": "",
+      "elements": [
+        {
+          "id": "ch-01",
+          "type": "chapitre",
+          "titre": "Pourquoi versionner ?",
+          "fichier": "01-pourquoi-versionner.md",
+          "numero": 1,
+          "duree_min": 1
+        },
+        {
+          "id": "ch-02",
+          "type": "chapitre",
+          "titre": "Premiers pas",
+          "fichier": "02-premiers-pas.md",
+          "numero": 2,
+          "duree_min": 1
+        }
+      ]
+    }
+  ]
+}
